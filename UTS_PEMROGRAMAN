@@ -1,0 +1,14 @@
+run:
+Masukkan jumlah mata kuliah: 1
+
+Data mata kuliah ke-1
+Nama mata kuliah : Kalkulus
+Jumlah SKS : 3
+Nilai huruf : 20
+Nilai tidak valid, dianggap 0
+
+===== HASIL PERHITUNGAN =====
+Total SKS        : 3
+Total Nilai Mutu : 0.0
+IPS Semester     : 0,00
+BUILD SUCCESSFUL (total time: 1 minute 7 seconds)
